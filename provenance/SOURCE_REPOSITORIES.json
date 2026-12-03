@@ -1,0 +1,20 @@
+{
+  "curated_utc": "2026-12-03T03:31:29.332033+00:00",
+  "sources": [
+    {
+      "name": "Garment-Color-Extractor",
+      "url": "https://github.com/folklazy/Garment-Color-Extractor",
+      "branch": "study/color-timing-v2-20261201",
+      "commit": "f2caf4cb8cbf7727756325013797001f20205159",
+      "main_commit": "4ecdbb5afaecf3b559dfde777ba1fbdc22539de6",
+      "modified": false
+    },
+    {
+      "name": "Body-Extraction-Human-WebApp",
+      "url": "https://github.com/folklazy/Body-Extraction-Human-WebApp",
+      "visibility": "private",
+      "commit": "5c6099f0332ca66b7f9db5aa25ca6965a9a2fc17",
+      "modified": false
+    }
+  ]
+}

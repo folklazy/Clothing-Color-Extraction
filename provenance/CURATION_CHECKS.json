@@ -1,0 +1,11 @@
+{
+  "status": "RELEASE_V1",
+  "curated_utc": "2026-12-03T03:31:41.802076+00:00",
+  "copied_files_verified_sha256": 86,
+  "original_sources_modified": false,
+  "canonical_results_modified": false,
+  "restricted_media_or_weights_copied": false,
+  "secrets_or_private_hosts_found": false,
+  "unittest_summary": "OK",
+  "pytest_contract_result": "3 passed in 0.04s"
+}

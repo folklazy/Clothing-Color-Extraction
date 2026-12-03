@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "weights_committed": false,
+  "artifacts": [
+    {
+      "artifact_id": "M4_CATEGORY_LAB_PROTOTYPES_v1",
+      "role": "deployed_web_app_color_method",
+      "filename": "m4_category_lab_prototypes_v1.json",
+      "bytes": 27132,
+      "sha256": "a61547feb9aa5fef1ff9546a4078f2a97416498314def87381e2e8c2af893bad",
+      "source_origin": "Extracted pure-JSON M4 parameters from outputs/color-methods-20261101/classic_m2_m5.joblib (614/614 exact parity verified)",
+      "training_dataset": "CCIHP (noncommercial academic subset: 300 train / 50 calibration images); excluded from public Git"
+    },
+    {
+      "artifact_id": "T4_MLP_62_64_32_12_v1",
+      "role": "color_benchmark_strict_accuracy_leader",
+      "filename": "learned_color.pt",
+      "bytes": 30493,
+      "sha256": "4145b416f9020422e389210af6eab6adc6d92d6c37af6033f60ffc712969bfde",
+      "parameters": 6508,
+      "training_dataset": "CCIHP (noncommercial academic subset: 300 train / 50 calibration images); excluded from public Git"
+    }
+  ]
+}
